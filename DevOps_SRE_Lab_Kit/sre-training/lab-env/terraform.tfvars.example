@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars and edit
+region       = "us-east-1"
+owner        = "ravi01"
+allowed_cidr = "203.0.113.10/32" # your LAPTOP's public IP: open https://checkip.amazonaws.com on the laptop (not in CloudShell)
+# key_name   = "lab-ravi01"      # optional: EC2 key pair for SSH / VS Code Remote-SSH (Part 0.5). Set it BEFORE the first apply
